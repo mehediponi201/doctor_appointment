@@ -85,4 +85,6 @@ Integrates with the provided REST API for authentication, doctor directory, and 
 - npm install 
 
 ### Run the application 
-- npm run dev 
+- npm run dev  
+
+### Live Link: https://ephemeral-alpaca-fa9a5e.netlify.app/
